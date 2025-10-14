@@ -1,0 +1,110 @@
+:root {
+  --color-principal: purple;
+  --espaciado: 12px;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: linear-gradient(to right, LightPink, LightCyan);
+    margin: 0;
+    padding: 20px;
+}
+.header {
+  display: flex; /* Habilita Flexbox */
+  justify-content: space-between; /* Distribuye el espacio entre los elementos */
+  align-items: center; /* Centra verticalmente el contenido */
+  padding: 10px; /* Añade un poco de espacio interno */
+  background-color: #f0f0f0;
+}
+
+header {
+    background: linear-gradient(MediumSpringGreen,Violet);
+    padding: var(--espaciado);
+}
+
+h1 {
+    color: var(--color-principal);
+}
+.header_right {
+  display: flex; /* Habilita Flexbox */
+  gap: 10px; /* Añade espacio entre los botones */
+  justify-content: flex-end;
+}
+button:hover {
+  background:MediumSpringGreen;
+  cursor: pointer;
+}
+button {
+  background: var(--color-principal);
+  padding: var(--espaciado);
+  font-weight: bold;
+  border-radius: 12px;
+  border: none;
+  color: white;
+}
+
+
+.main {
+    margin-top: 20px;
+
+} 
+
+.tarjeta {
+  margin: auto;
+  width: 400px;
+  padding: var(--espaciado);
+  border: 2px solid purple;
+  background: LightPink;
+}
+
+.titulo {
+  color: var(--color-principal);
+}
+
+.mensaje {
+  color: var(--color-principal);
+}
+
+.boton {
+  background: var(--color-principal);
+  padding: var(--espaciado);
+  font-weight: bold;
+}
+
+.titulo::before {
+  content: " ⚠ ";
+}
+
+.boton::after {
+  content: " 🤍 ";
+}
+.mensaje::first-letter {
+  color: Indigo;
+  font-size: 1.3em;
+}
+.tarjeta {
+    --sombra: 5px 5px 10px rgba(0, 0, 0, 0.2);
+  box-shadow: var(--sombra);
+  background: linear-gradient(MediumSpringGreen,Violet);
+  text-align: center;
+  border-top-left-radius:63px;
+  border-top-right-radius:0px;
+  border-bottom-left-radius:0px;
+  border-bottom-right-radius:60px;
+}
+.boton:hover {
+  background:MediumSpringGreen;
+  cursor: pointer;
+}
+.mensaje::after {
+  content:"";
+}
+.tarjeta:hover {
+  cursor: pointer;
+}
+footer {
+  text-align: center;
+  margin-top: 20px;
+  font-size: 0.9em;
+  color: #555;
+} 
